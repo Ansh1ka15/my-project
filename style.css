@@ -1,0 +1,39 @@
+body{
+    background-color: rgb(237, 242, 246);
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+}
+button{
+    padding: 10px 20px;
+    color: white;
+    border:none;
+    cursor:pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    width: 280px;
+    margin: 8px 0;
+}
+#green{
+    background-color: rgb(16, 183, 16);
+}
+#red{
+    background-color: rgb(246, 37, 37);
+}
+.content{
+    align-content: center;
+    text-align: center;
+    border: none;
+    background-color: white;
+    padding: 20px;
+    height:200px;
+    width: 300px;
+    border-radius: 8px;
+}
+h1{
+    color: rgb(16, 183, 16);
+    font-size: 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px;
+}
